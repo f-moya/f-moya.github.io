@@ -4,7 +4,7 @@ export default defineAstroPaperConfig({
   site: {
     url: "https://fmoya.dev/",
     title: "Federico Moyá",
-    description: "Software engineer building and scaling high-performance SaaS applications. Writing about Rust, Rails, cloud infrastructure and security.",
+    description: "Federico Moyá is a staff engineer working on backend and data infrastructure with PostgreSQL, ClickHouse, Rust and Ruby. Writing about databases, Rust and production engineering.",
     author: "Federico Moyá",
     profile: "https://fmoya.dev/about",
     ogImage: "default-og.jpg",
@@ -27,7 +27,7 @@ export default defineAstroPaperConfig({
   },
   socials: [
     { name: "github",   url: "https://github.com/f-moya" },
-    { name: "linkedin", url: "https://www.linkedin.com/in/federicomoya/" },
+    { name: "linkedin", url: "https://www.linkedin.com/in/federico-moya" },
   ],
   shareLinks: [
     { name: "whatsapp", url: "https://wa.me/?text=" },
