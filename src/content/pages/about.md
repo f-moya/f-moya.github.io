@@ -30,4 +30,4 @@ I've contributed to the Code Climate test-reporter and analyzer engines, the Qlt
 
 ## Elsewhere
 
-[GitHub](https://github.com/f-moya) · [LinkedIn](https://www.linkedin.com/in/federico-moya)
+[GitHub](https://github.com/f-moya) · [LinkedIn](https://www.linkedin.com/in/federico-moya) · [Resume](/resume/)
