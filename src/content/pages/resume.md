@@ -11,7 +11,7 @@ Montevideo, Uruguay (UTC-3) | [github.com/f-moya](https://github.com/f-moya) | [
 
 ## Summary
 
-Staff engineer with 10 years of experience designing and operating production web platforms and data infrastructure. Founding engineer at Qlty and long-time Code Climate engineer.
+Staff engineer at AirOps with 10 years of experience designing and operating production web platforms and data infrastructure. Previously founding engineer at Qlty and, before that, a Code Climate engineer for four years.
 
 ## Skills
 
