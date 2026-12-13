@@ -68,12 +68,11 @@ Built the cart and product selector flows for seatcoversunlimited.com, an ERP fo
 
 ## Open Source
 
-- **[Code Climate test-reporter](https://github.com/qltysh-archive/test-reporter) (Go):** 15 merged PRs across coverage format support and release automation
-- **[Code Climate analyzer engines](https://github.com/qltysh-archive):** 48 merged PRs across 15 engines (ESLint, RuboCop, PHP_CodeSniffer, PHPMD and others)
-- **[Qlty and Code Climate CLI](https://github.com/qltysh/qlty):** 18 merged PRs covering releases and plugin support
-- **[SimpleCov](https://github.com/simplecov-ruby/simplecov) and [simplecov_json_formatter](https://github.com/codeclimate-community/simplecov_json_formatter):** JSON formatter documentation and tests; contributor to the formatter gem
-- **Other contributions:** Code Climate API documentation (5 merged PRs), the non-profit ApprenticeshipStandards.org Rails application (3 merged PRs) and authzed-rb, the SpiceDB Ruby client (1 merged PR)
-- **[Stack Overflow](https://stackoverflow.com/users/5302191/federico-moya):** 9 answers, including a GitHub Actions answer with 72 votes
+- **[simplecov_json_formatter](https://github.com/codeclimate-community/simplecov_json_formatter):** authored the JSON output format for [SimpleCov](https://github.com/simplecov-ruby/simplecov), Ruby's standard code coverage library. Published as a gem that SimpleCov depends on, with over 280M downloads, used by CI coverage tools across the Ruby ecosystem. Also wrote the formatter's documentation and tests in SimpleCov itself.
+- **[Code Climate test-reporter](https://github.com/qltysh-archive/test-reporter) (Go):** open-source CLI that uploads test coverage from CI to Code Climate. Added support for SimpleCov's JSON coverage output and automated its release process.
+- **[Code Climate analyzer engines](https://github.com/qltysh-archive):** open-source wrappers that run static analysis tools (ESLint, RuboCop, PHP_CodeSniffer, PHPMD and others) inside Code Climate Quality. Kept them current with new tool releases and added monorepo support to the ESLint engine.
+- **[Qlty CLI](https://github.com/qltysh/qlty):** open-source code quality CLI (formerly the Code Climate CLI). Added support for more static analysis tools and improved its release pipeline.
+- **[Stack Overflow](https://stackoverflow.com/users/5302191/federico-moya):** top answer explains how to get the current branch in GitHub Actions (72 votes, on a question with about 480k views)
 
 ## Education
 
